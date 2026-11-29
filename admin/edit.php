@@ -64,7 +64,6 @@ if ($post_id > 0) {
 
 <h1 class="mb-4"><i class="bi bi-pencil-square"></i> កែសម្រួលអត្ថបទ</h1>
 
-<!-- ហ្វอร์មសម្រាប់កែសម្រួលអត្ថបទ -->
 <section class="admin-section">
     <form action="edit.php?id=<?= $post_id ?>" method="POST">
         <!-- Input លាក់ទុកសម្រាប់បញ្ជូន ID របស់អត្ថបទ -->
