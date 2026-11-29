@@ -1,0 +1,101 @@
+/* General Body Styling */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8f9fa; /* Light grey background */
+}
+
+/* Khmer Font Styling */
+.koulen-font {
+    font-family: 'Koulen', cursive;
+    letter-spacing: 0.5px;
+}
+html[lang="kh"] h1, 
+html[lang="kh"] h2, 
+html[lang="kh"] h3, 
+html[lang="kh"] h4, 
+html[lang="kh"] h5,
+html[lang="kh"] .card-title,
+html[lang="kh"] .navbar-brand {
+    font-family: 'Koulen', cursive;
+}
+html[lang="kh"] body {
+    font-family: 'Roboto', 'Koulen', sans-serif;
+}
+
+/* Featured Post Styling */
+.featured-post-card {
+    position: relative;
+    border: none;
+    min-height: 450px;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    align-items: flex-end;
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+.featured-post-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 60%);
+    z-index: 1;
+}
+
+.featured-post-card .card-body {
+    position: relative;
+    z-index: 2;
+}
+
+.featured-post-card .card-title {
+    font-size: 2.25rem;
+    font-weight: 700;
+}
+
+/* Standard Post Card Styling */
+.post-card {
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    border: none;
+    overflow: hidden; 
+}
+
+.post-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+}
+
+.post-card .card-img-container {
+    overflow: hidden;
+}
+
+.post-card-img {
+    height: 220px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.post-card:hover .post-card-img {
+    transform: scale(1.08);
+}
+
+/* Category Badge Styling */
+.category-badge {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 0.4em 0.8em;
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 0.75rem;
+}
+
+/* Meta Data Styling */
+.post-meta {
+    font-size: 0.85rem;
+    color: #6c757d;
+}
